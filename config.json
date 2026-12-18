@@ -1,21 +1,21 @@
 {
-  "changelog": "Rotación inmediata en todas las orientaciones, flotante limpio solo con el vídeo y actualización más rápida.",
-  "latestVersion": "2027.139",
-  "latestVersionCode": 2027140,
+  "changelog": "Sin pantalla de carga: arranque ultrarrápido directo al Inicio.",
+  "latestVersion": "2027.140",
+  "latestVersionCode": 2027141,
   "maintenance": {
     "enabled": false,
     "message": "",
     "title": "Mantenimiento"
   },
-  "minVersion": "2027.139",
-  "minVersionCode": 2027140,
-  "pcChangelog": "Instalar ahora descarga e instala al instante sin pasar archivos, rotación y flotante limpio solo con el vídeo.",
-  "pcLatestVersion": "2027.139",
-  "pcLatestVersionCode": 2027140,
-  "pcMinVersion": "2027.139",
-  "pcMinVersionCode": 2027140,
-  "pcSha256": "a282b70dd1f09c51c70f39bda409353a2a4d85bf678e314b81e47e70d9c05e11",
-  "pcSize": 42874456,
-  "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.139/OstinMusic-PC-v2027.139-setup.exe",
-  "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.139/OstinMusic-v2027.139.apk"
+  "minVersion": "2027.140",
+  "minVersionCode": 2027141,
+  "pcChangelog": "Sin pantalla de carga: arranque ultrarrápido directo al Inicio, actualizando en el mismo lugar sin duplicados.",
+  "pcLatestVersion": "2027.140",
+  "pcLatestVersionCode": 2027141,
+  "pcMinVersion": "2027.140",
+  "pcMinVersionCode": 2027141,
+  "pcSha256": "e6e84585b2cdbd11dff294f0e7cd776275fdb729df86b0fbc4066ae30186326e",
+  "pcSize": 42663131,
+  "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.140/OstinMusic-PC-v2027.140-setup.exe",
+  "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.140/OstinMusic-v2027.140.apk"
 }
