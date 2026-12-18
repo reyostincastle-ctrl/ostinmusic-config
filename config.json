@@ -9,11 +9,11 @@
   },
   "minVersion": "2027.138",
   "minVersionCode": 2027139,
-  "pcChangelog": "Diseño, Ajustes de descargas, Almacenamiento, INFINITY, Vinilo 5 estilos y letra sincronizada.",
-  "pcLatestVersion": "2027.137",
-  "pcLatestVersionCode": 2027138,
-  "pcMinVersion": "2027.137",
-  "pcMinVersionCode": 2027138,
-  "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.137/OstinMusic-PC-v2027.137-setup.exe",
+  "pcChangelog": "15 insignias premium, letra de canciones, reproductor nuevo y mejoras de velocidad.",
+  "pcLatestVersion": "2027.138",
+  "pcLatestVersionCode": 2027139,
+  "pcMinVersion": "2027.138",
+  "pcMinVersionCode": 2027139,
+  "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.138/OstinMusic-PC-v2027.138-setup.exe",
   "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.138/OstinMusic-v2027.138.apk"
 }
