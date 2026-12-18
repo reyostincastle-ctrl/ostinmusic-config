@@ -1,19 +1,21 @@
 {
-  "changelog": "15 insignias premium, letra con 21 proveedores, reproductor nuevo y mejoras de velocidad.",
-  "latestVersion": "2027.138",
-  "latestVersionCode": 2027139,
+  "changelog": "Rotación inmediata en todas las orientaciones, flotante limpio solo con el vídeo y actualización más rápida.",
+  "latestVersion": "2027.139",
+  "latestVersionCode": 2027140,
   "maintenance": {
     "enabled": false,
     "message": "",
     "title": "Mantenimiento"
   },
-  "minVersion": "2027.138",
-  "minVersionCode": 2027139,
-  "pcChangelog": "15 insignias premium, letra de canciones, reproductor nuevo y mejoras de velocidad.",
-  "pcLatestVersion": "2027.138",
-  "pcLatestVersionCode": 2027139,
-  "pcMinVersion": "2027.138",
-  "pcMinVersionCode": 2027139,
-  "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.138/OstinMusic-PC-v2027.138-setup.exe",
-  "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.138/OstinMusic-v2027.138.apk"
+  "minVersion": "2027.139",
+  "minVersionCode": 2027140,
+  "pcChangelog": "Instalar ahora descarga e instala al instante sin pasar archivos, rotación y flotante limpio solo con el vídeo.",
+  "pcLatestVersion": "2027.139",
+  "pcLatestVersionCode": 2027140,
+  "pcMinVersion": "2027.139",
+  "pcMinVersionCode": 2027140,
+  "pcSha256": "a282b70dd1f09c51c70f39bda409353a2a4d85bf678e314b81e47e70d9c05e11",
+  "pcSize": 42874456,
+  "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.139/OstinMusic-PC-v2027.139-setup.exe",
+  "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.139/OstinMusic-v2027.139.apk"
 }
