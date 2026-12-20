@@ -18,9 +18,9 @@
   "pcSize": 42664528,
   "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.141/OstinMusic-PC-v2027.141-setup.exe",
   "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.140/OstinMusic-v2027.140.apk",
-  "auraLatestVersionCode": 59,
-  "auraLatestVersionName": "59",
-  "auraUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/auramusic-v59/AuraMusic-v59.apk",
-  "auraSha256": "bc561343356d5ba0f5277c37052496bc6cc0f699863b4029d5d76567b38d8bcc",
-  "auraNotes": "AuraMusic v59: rediseño teal completo, sin Infinity, insignias pequeñas, buscador perfeccionado."
+  "auraLatestVersionCode": 60,
+  "auraLatestVersionName": "60",
+  "auraUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/auramusic-v60/AuraMusic-v60.apk",
+  "auraSha256": "bf705fc8ef5d27750660ea742e727726392f4e4fbf7b8a9791b19da7100f183e",
+  "auraNotes": "AuraMusic v60: rediseño teal estructural visible, Tu mix diario, sin Infinity, insignias pequeñas."
 }
