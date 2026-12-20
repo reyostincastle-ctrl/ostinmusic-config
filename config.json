@@ -2,7 +2,11 @@
   "changelog": "Sin pantalla de carga: arranque ultrarrápido directo al Inicio.",
   "latestVersion": "2027.140",
   "latestVersionCode": 2027141,
-  "maintenance": {"enabled": false, "message": "", "title": "Mantenimiento"},
+  "maintenance": {
+    "enabled": false,
+    "message": "",
+    "title": "Mantenimiento"
+  },
   "minVersion": "2027.140",
   "minVersionCode": 2027141,
   "pcChangelog": "Arreglo PC: ya no se queda en pantalla al abrir. Actualización automática estilo Epic que se instala sola sin atrapar, y apertura en pantalla completa automática.",
@@ -13,5 +17,10 @@
   "pcSha256": "962872dcc98b847b105f7b469b66fdc77161a5c008a4c2cf65990c486f9542bf",
   "pcSize": 42664528,
   "pcUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.141/OstinMusic-PC-v2027.141-setup.exe",
-  "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.140/OstinMusic-v2027.140.apk"
+  "updateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/v2027.140/OstinMusic-v2027.140.apk",
+  "auraLatestVersionCode": 58,
+  "auraLatestVersionName": "58",
+  "auraUpdateUrl": "https://github.com/reyostincastle-ctrl/ostinmusic-config/releases/download/auramusic-v58/AuraMusic-v58.apk",
+  "auraSha256": "234d3ac25bb78a1c33dc15945dac6e43b77f308afc50ad9d7c79983fca599fb8",
+  "auraNotes": "AuraMusic v58: arrastre vídeo/letra, horizontal 500 DP, flotante solo con vídeo habilitado, insignias sin cerrar, buscador nuevo."
 }
